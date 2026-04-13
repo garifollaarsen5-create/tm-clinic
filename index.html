@@ -1,0 +1,315 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+<meta name="theme-color" content="#0a0a0a" />
+<title>TM Clinic — Стоматология в Актобе</title>
+<meta name="description" content="TM Clinic — современная стоматология в Актобе. 50 000 довольных улыбок. Запись по WhatsApp." />
+<link rel="icon" type="image/svg+xml" href="assets/logo.svg" />
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+<!-- Header -->
+<header class="header" id="header">
+  <div class="container header__inner">
+    <a href="#home" class="logo" aria-label="TM Clinic">
+      <img src="assets/logo.svg" alt="TM Clinic" class="logo__img" />
+      <span class="logo__text">TM <em>clinic</em></span>
+    </a>
+
+    <nav class="nav" id="nav">
+      <a href="#about" data-i18n="nav.about">О клинике</a>
+      <a href="#services" data-i18n="nav.services">Услуги</a>
+      <a href="#reviews" data-i18n="nav.reviews">Отзывы</a>
+      <a href="#contacts" data-i18n="nav.contacts">Контакты</a>
+    </nav>
+
+    <div class="header__actions">
+      <div class="lang" role="tablist" aria-label="Language">
+        <button class="lang__btn active" data-lang="ru" aria-pressed="true">RU</button>
+        <button class="lang__btn" data-lang="kk" aria-pressed="false">KZ</button>
+      </div>
+      <a class="btn btn--primary btn--sm" href="https://wa.me/77084711071" target="_blank" rel="noopener">
+        <svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor" aria-hidden="true"><path d="M19.11 17.27c-.28-.14-1.64-.81-1.89-.9-.25-.09-.44-.14-.62.14-.18.28-.71.9-.87 1.08-.16.18-.32.2-.6.07-.28-.14-1.17-.43-2.22-1.37-.82-.73-1.37-1.63-1.53-1.91-.16-.28-.02-.43.12-.57.13-.13.28-.32.42-.49.14-.16.18-.28.28-.46.09-.18.05-.35-.02-.49-.07-.14-.62-1.49-.85-2.04-.22-.53-.45-.46-.62-.47l-.53-.01c-.18 0-.48.07-.74.35-.25.28-.97.95-.97 2.31s.99 2.68 1.13 2.86c.14.18 1.95 2.98 4.72 4.18.66.28 1.18.45 1.58.58.66.21 1.27.18 1.75.11.53-.08 1.64-.67 1.87-1.32.23-.65.23-1.21.16-1.32-.07-.11-.25-.18-.53-.32zM12.04 2C6.5 2 2 6.5 2 12.04c0 1.79.47 3.53 1.36 5.06L2 22l5.07-1.33a9.96 9.96 0 0 0 4.97 1.33h.01c5.54 0 10.04-4.5 10.04-10.04 0-2.68-1.04-5.2-2.94-7.1A9.97 9.97 0 0 0 12.04 2zm0 18.05h-.01a8.3 8.3 0 0 1-4.23-1.16l-.3-.18-3.01.79.8-2.93-.2-.3a8.29 8.29 0 1 1 15.39-4.23c0 4.58-3.72 8.31-8.44 8.31z"/></svg>
+        <span data-i18n="cta.book">Записаться</span>
+      </a>
+      <button class="burger" id="burger" aria-label="Menu"><span></span><span></span><span></span></button>
+    </div>
+  </div>
+</header>
+
+<!-- Hero -->
+<section class="hero" id="home">
+  <div class="hero__bg"><span class="glow glow--1"></span><span class="glow glow--2"></span></div>
+  <div class="container hero__inner">
+    <div class="hero__content reveal">
+      <span class="eyebrow"><i></i><span data-i18n="hero.eyebrow">Стоматология · Актобе · 2026</span></span>
+      <h1 class="hero__title">
+        <span data-i18n="hero.title1">Здоровая улыбка —</span><br/>
+        <span class="accent" data-i18n="hero.title2">наше искусство</span>
+      </h1>
+      <p class="hero__sub" data-i18n="hero.sub">TM Clinic — современная стоматология с бережным подходом, передовым оборудованием и безупречной эстетикой.</p>
+      <div class="hero__cta">
+        <a class="btn btn--primary" href="https://wa.me/77084711071" target="_blank" rel="noopener">
+          <span data-i18n="cta.wa">Написать в WhatsApp</span>
+          <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+        </a>
+        <a class="btn btn--ghost" href="tel:+77084711071">
+          <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.8 19.8 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6A19.79 19.79 0 0 1 2.12 4.18 2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.12.9.34 1.78.66 2.6a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.48-1.23a2 2 0 0 1 2.11-.45c.82.32 1.7.54 2.6.66A2 2 0 0 1 22 16.92z"/></svg>
+          +7 708 471 1071
+        </a>
+      </div>
+
+      <div class="hero__stats">
+        <div class="stat"><b data-count="50000">0</b><span>+</span><p data-i18n="stats.smiles">довольных улыбок</p></div>
+        <div class="stat"><b data-count="15">0</b><span>+</span><p data-i18n="stats.exp">лет опыта</p></div>
+        <div class="stat"><b data-count="100">0</b><span>%</span><p data-i18n="stats.sterile">стерильность</p></div>
+      </div>
+    </div>
+
+    <div class="hero__card reveal">
+      <div class="card-logo">
+        <img src="assets/logo.svg" alt="TM Clinic" />
+      </div>
+      <div class="card-hours">
+        <h4 data-i18n="hours.title">Режим работы</h4>
+        <ul>
+          <li><span data-i18n="hours.weekdays">Пн — Пт</span><b>09:00 — 19:00</b></li>
+          <li><span data-i18n="hours.weekends">Сб — Вс</span><b>10:00 — 18:00</b></li>
+        </ul>
+        <a class="card-hours__link" href="#contacts" data-i18n="hours.route">Построить маршрут →</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- About -->
+<section class="section" id="about">
+  <div class="container">
+    <div class="section__head reveal">
+      <span class="tag" data-i18n="about.tag">О клинике</span>
+      <h2 data-i18n="about.title">Стоматология, которой доверяют</h2>
+      <p data-i18n="about.sub">Мы создаём улыбки, которыми гордимся. Комфорт, безопасность и эстетика — в каждом визите.</p>
+    </div>
+
+    <div class="features">
+      <article class="feature reveal">
+        <div class="feature__icon">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M12 2c2 0 3 1 4 1s3-1 5 1 2 6 1 9-2 4-2 7-1 3-2 3-2-2-2-5-1-4-2-4-2 1-2 4-1 5-2 5-2 0-2-3-1-4-2-7-1-7 1-9 3-1 5-1 2-1 4-1z"/></svg>
+        </div>
+        <h3 data-i18n="feat.1.t">Бережное лечение</h3>
+        <p data-i18n="feat.1.d">Современная анестезия и деликатный подход без боли и стресса.</p>
+      </article>
+      <article class="feature reveal">
+        <div class="feature__icon">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M3 12h4l3-8 4 16 3-8h4"/></svg>
+        </div>
+        <h3 data-i18n="feat.2.t">Технологии 2026</h3>
+        <p data-i18n="feat.2.d">Цифровая диагностика, 3D-снимки и высокоточные материалы.</p>
+      </article>
+      <article class="feature reveal">
+        <div class="feature__icon">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M12 22s8-4 8-12V5l-8-3-8 3v5c0 8 8 12 8 12z"/></svg>
+        </div>
+        <h3 data-i18n="feat.3.t">Стерильность 100%</h3>
+        <p data-i18n="feat.3.d">Строгие стандарты обработки инструментов и безопасности пациентов.</p>
+      </article>
+      <article class="feature reveal">
+        <div class="feature__icon">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><circle cx="12" cy="8" r="4"/><path d="M4 21a8 8 0 0 1 16 0"/></svg>
+        </div>
+        <h3 data-i18n="feat.4.t">Опытные врачи</h3>
+        <p data-i18n="feat.4.d">Команда профессионалов с международной подготовкой.</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- Services -->
+<section class="section section--alt" id="services">
+  <div class="container">
+    <div class="section__head reveal">
+      <span class="tag" data-i18n="serv.tag">Услуги</span>
+      <h2 data-i18n="serv.title">Полный спектр стоматологии</h2>
+      <p data-i18n="serv.sub">От профилактики до сложной имплантации — всё в одной клинике.</p>
+    </div>
+
+    <div class="services">
+      <a class="service reveal" href="https://wa.me/77084711071" target="_blank" rel="noopener">
+        <div class="service__ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M8 2v4M16 2v4M4 10h16M5 6h14a2 2 0 0 1 2 2v12a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2z"/></svg></div>
+        <h3 data-i18n="s.1.t">Терапия</h3>
+        <p data-i18n="s.1.d">Лечение кариеса, реставрация, эстетические пломбы.</p>
+        <span class="arrow">→</span>
+      </a>
+      <a class="service reveal" href="https://wa.me/77084711071" target="_blank" rel="noopener">
+        <div class="service__ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M12 2l3 6 6 1-4 5 1 6-6-3-6 3 1-6-4-5 6-1z"/></svg></div>
+        <h3 data-i18n="s.2.t">Эстетика</h3>
+        <p data-i18n="s.2.d">Виниры, отбеливание, художественная реставрация.</p>
+        <span class="arrow">→</span>
+      </a>
+      <a class="service reveal" href="https://wa.me/77084711071" target="_blank" rel="noopener">
+        <div class="service__ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M12 3v18M4 8h16M4 16h16"/></svg></div>
+        <h3 data-i18n="s.3.t">Ортодонтия</h3>
+        <p data-i18n="s.3.d">Брекеты и элайнеры — ровные зубы в комфорте.</p>
+        <span class="arrow">→</span>
+      </a>
+      <a class="service reveal" href="https://wa.me/77084711071" target="_blank" rel="noopener">
+        <div class="service__ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></div>
+        <h3 data-i18n="s.4.t">Имплантация</h3>
+        <p data-i18n="s.4.d">Надёжные импланты премиум-систем с гарантией.</p>
+        <span class="arrow">→</span>
+      </a>
+      <a class="service reveal" href="https://wa.me/77084711071" target="_blank" rel="noopener">
+        <div class="service__ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M3 12h18M12 3v18"/></svg></div>
+        <h3 data-i18n="s.5.t">Хирургия</h3>
+        <p data-i18n="s.5.d">Безопасное удаление и сложные операции.</p>
+        <span class="arrow">→</span>
+      </a>
+      <a class="service reveal" href="https://wa.me/77084711071" target="_blank" rel="noopener">
+        <div class="service__ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M4 4h16v6H4zM4 14h16v6H4z"/></svg></div>
+        <h3 data-i18n="s.6.t">Детская стоматология</h3>
+        <p data-i18n="s.6.d">Заботливый приём маленьких пациентов.</p>
+        <span class="arrow">→</span>
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- Reviews -->
+<section class="section" id="reviews">
+  <div class="container">
+    <div class="section__head reveal">
+      <span class="tag" data-i18n="rev.tag">Отзывы</span>
+      <h2 data-i18n="rev.title">Нам доверяют 50 000+ пациентов</h2>
+      <p data-i18n="rev.sub">Истории улыбок из нашего Instagram — актуальные отзывы реальных клиентов.</p>
+    </div>
+
+    <div class="reviews">
+      <figure class="review reveal">
+        <div class="review__stars">★★★★★</div>
+        <blockquote data-i18n="rev.1">«Прекрасная клиника! Чисто, современно, врачи очень внимательные. Поставили виниры — результат превзошёл ожидания.»</blockquote>
+        <figcaption><b>Айгерим</b><span>Instagram</span></figcaption>
+      </figure>
+      <figure class="review reveal">
+        <div class="review__stars">★★★★★</div>
+        <blockquote data-i18n="rev.2">«Делала отбеливание и чистку. Всё на высшем уровне, абсолютно без боли. Рекомендую всем знакомым!»</blockquote>
+        <figcaption><b>Мадина</b><span>Instagram</span></figcaption>
+      </figure>
+      <figure class="review reveal">
+        <div class="review__stars">★★★★★</div>
+        <blockquote data-i18n="rev.3">«Поставил имплант. Процедура быстрая, врач профессионал. Спасибо TM Clinic за новый зуб и уверенность!»</blockquote>
+        <figcaption><b>Данияр</b><span>Instagram</span></figcaption>
+      </figure>
+      <figure class="review reveal">
+        <div class="review__stars">★★★★★</div>
+        <blockquote data-i18n="rev.4">«Водила ребёнка — персонал нашёл подход, дочка больше не боится стоматолога. Огромная благодарность!»</blockquote>
+        <figcaption><b>Асель</b><span>Instagram</span></figcaption>
+      </figure>
+      <figure class="review reveal">
+        <div class="review__stars">★★★★★</div>
+        <blockquote data-i18n="rev.5">«Ставил брекеты здесь, результат через год — идеальная улыбка. Сервис, цены, атмосфера — всё отлично.»</blockquote>
+        <figcaption><b>Ерлан</b><span>Instagram</span></figcaption>
+      </figure>
+      <figure class="review reveal">
+        <div class="review__stars">★★★★★</div>
+        <blockquote data-i18n="rev.6">«Очень уютно, приятная команда. Лечение кариеса прошло быстро и безболезненно. Буду возвращаться!»</blockquote>
+        <figcaption><b>Камила</b><span>Instagram</span></figcaption>
+      </figure>
+    </div>
+
+    <div class="reviews__cta reveal">
+      <a class="btn btn--ghost" href="https://www.instagram.com/tm_clinic_" target="_blank" rel="noopener">
+        <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor"/></svg>
+        <span data-i18n="rev.more">Все отзывы в Instagram</span>
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- Contacts -->
+<section class="section section--alt" id="contacts">
+  <div class="container">
+    <div class="section__head reveal">
+      <span class="tag" data-i18n="cont.tag">Контакты</span>
+      <h2 data-i18n="cont.title">Ждём вас в TM Clinic</h2>
+      <p data-i18n="cont.sub">Запишитесь удобным способом — мы на связи каждый день.</p>
+    </div>
+
+    <div class="contacts">
+      <div class="contacts__info reveal">
+        <a class="contact" href="https://wa.me/77084711071" target="_blank" rel="noopener">
+          <div class="contact__ic wa"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M19.11 17.27c-.28-.14-1.64-.81-1.89-.9-.25-.09-.44-.14-.62.14-.18.28-.71.9-.87 1.08-.16.18-.32.2-.6.07-.28-.14-1.17-.43-2.22-1.37-.82-.73-1.37-1.63-1.53-1.91-.16-.28-.02-.43.12-.57.13-.13.28-.32.42-.49.14-.16.18-.28.28-.46.09-.18.05-.35-.02-.49-.07-.14-.62-1.49-.85-2.04-.22-.53-.45-.46-.62-.47l-.53-.01c-.18 0-.48.07-.74.35-.25.28-.97.95-.97 2.31s.99 2.68 1.13 2.86c.14.18 1.95 2.98 4.72 4.18 2.77 1.2 2.77.8 3.27.75.5-.05 1.64-.67 1.87-1.32.23-.65.23-1.21.16-1.32-.07-.11-.25-.18-.53-.32zM12.04 2C6.5 2 2 6.5 2 12.04c0 1.79.47 3.53 1.36 5.06L2 22l5.07-1.33a9.96 9.96 0 0 0 4.97 1.33c5.54 0 10.04-4.5 10.04-10.04 0-2.68-1.04-5.2-2.94-7.1A9.97 9.97 0 0 0 12.04 2z"/></svg></div>
+          <div><span data-i18n="cont.wa">WhatsApp</span><b>+7 708 471 1071</b></div>
+        </a>
+        <a class="contact" href="tel:+77084711071">
+          <div class="contact__ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.8 19.8 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6A19.79 19.79 0 0 1 2.12 4.18 2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.12.9.34 1.78.66 2.6a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.48-1.23a2 2 0 0 1 2.11-.45c.82.32 1.7.54 2.6.66A2 2 0 0 1 22 16.92z"/></svg></div>
+          <div><span data-i18n="cont.phone">Телефон</span><b>+7 708 471 1071</b></div>
+        </a>
+        <a class="contact" href="https://www.instagram.com/tm_clinic_" target="_blank" rel="noopener">
+          <div class="contact__ic ig"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor"/></svg></div>
+          <div><span>Instagram</span><b>@tm_clinic_</b></div>
+        </a>
+        <a class="contact" href="https://www.threads.com/@tm_clinic_?igshid=NTc4MTIwNjQ2YQ==" target="_blank" rel="noopener">
+          <div class="contact__ic"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12.2 2C6.6 2 3 5.6 3 11.9c0 6.3 3.5 10.1 9 10.1 5 0 8.3-3 8.9-7.2.3-2-.2-3.9-1.4-5.3-1-1.1-2.4-1.9-4.1-2.3-.1-1.4-.6-2.5-1.4-3.2-.9-.8-2-1-3.1-1-1.4 0-2.6.5-3.3 1.4l1.5 1.2c.4-.5 1-.7 1.8-.7.6 0 1.2.2 1.6.6.4.4.6.9.7 1.6-.7 0-1.4.1-2.1.2C9.6 6.5 8.7 7 8.1 7.7c-.6.7-.9 1.6-.8 2.6.1 1 .6 1.8 1.4 2.3.7.5 1.6.7 2.5.7 1.4 0 2.6-.4 3.5-1.2.8-.8 1.3-1.9 1.5-3.3 1 .3 1.8.8 2.4 1.5.7.8 1 1.9.8 3.1-.4 3-2.7 4.9-6.5 4.9-4.4 0-7-3-7-8.3 0-5.3 2.8-8 7.3-8 2.3 0 4.2.9 5.4 2.5l1.5-1.2C18.2 3.1 15.7 2 12.2 2zm.3 8.9c-.6 0-1.1-.1-1.5-.4-.3-.2-.5-.5-.5-.8 0-.3.1-.6.4-.9.4-.4 1-.5 1.8-.6.4 0 .9-.1 1.4-.1-.1 1-.4 1.7-.8 2.2-.2.4-.5.6-.8.6z"/></svg></div>
+          <div><span>Threads</span><b>@tm_clinic_</b></div>
+        </a>
+        <a class="contact" href="https://2gis.kz/aktobe/geo/70000001080491029" target="_blank" rel="noopener">
+          <div class="contact__ic map"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg></div>
+          <div><span data-i18n="cont.addr">Адрес · 2GIS</span><b data-i18n="cont.city">Актобе, TM Clinic</b></div>
+        </a>
+        <div class="contact contact--static">
+          <div class="contact__ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></div>
+          <div>
+            <span data-i18n="hours.title">Режим работы</span>
+            <b><span data-i18n="hours.weekdays">Пн–Пт</span> 09:00–19:00 · <span data-i18n="hours.weekends">Сб–Вс</span> 10:00–18:00</b>
+          </div>
+        </div>
+      </div>
+
+      <div class="map reveal">
+        <iframe
+          title="TM Clinic 2GIS"
+          src="https://widgets.2gis.com/widget?type=firmsonmap&options=%7B%22pos%22%3A%7B%22lat%22%3A50.28%2C%22lon%22%3A57.17%2C%22zoom%22%3A16%7D%2C%22opt%22%3A%7B%22city%22%3A%22aktobe%22%7D%2C%22org%22%3A%2270000001080491029%22%7D"
+          loading="lazy"
+          allowfullscreen></iframe>
+        <a class="map__overlay" href="https://2gis.kz/aktobe/geo/70000001080491029" target="_blank" rel="noopener" data-i18n="cont.open2gis">Открыть в 2GIS →</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Footer -->
+<footer class="footer">
+  <div class="container footer__inner">
+    <a href="#home" class="logo">
+      <img src="assets/logo.svg" alt="TM Clinic" class="logo__img" />
+      <span class="logo__text">TM <em>clinic</em></span>
+    </a>
+    <p class="footer__copy">© 2026 TM Clinic · <span data-i18n="footer.rights">Все права защищены</span></p>
+    <div class="footer__socials">
+      <a href="https://www.instagram.com/tm_clinic_" target="_blank" rel="noopener" aria-label="Instagram">
+        <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor"/></svg>
+      </a>
+      <a href="https://www.threads.com/@tm_clinic_?igshid=NTc4MTIwNjQ2YQ==" target="_blank" rel="noopener" aria-label="Threads">
+        <svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor"><path d="M12.2 2C6.6 2 3 5.6 3 11.9c0 6.3 3.5 10.1 9 10.1 5 0 8.3-3 8.9-7.2.3-2-.2-3.9-1.4-5.3-1-1.1-2.4-1.9-4.1-2.3-.1-1.4-.6-2.5-1.4-3.2-.9-.8-2-1-3.1-1-1.4 0-2.6.5-3.3 1.4l1.5 1.2c.4-.5 1-.7 1.8-.7.6 0 1.2.2 1.6.6.4.4.6.9.7 1.6-.7 0-1.4.1-2.1.2C9.6 6.5 8.7 7 8.1 7.7c-.6.7-.9 1.6-.8 2.6.1 1 .6 1.8 1.4 2.3.7.5 1.6.7 2.5.7 1.4 0 2.6-.4 3.5-1.2.8-.8 1.3-1.9 1.5-3.3 1 .3 1.8.8 2.4 1.5.7.8 1 1.9.8 3.1-.4 3-2.7 4.9-6.5 4.9-4.4 0-7-3-7-8.3 0-5.3 2.8-8 7.3-8 2.3 0 4.2.9 5.4 2.5l1.5-1.2C18.2 3.1 15.7 2 12.2 2z"/></svg>
+      </a>
+      <a href="https://wa.me/77084711071" target="_blank" rel="noopener" aria-label="WhatsApp">
+        <svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm5.5 14.2c-.2.6-1.3 1.2-1.8 1.3-.5.1-1.1.1-1.7-.1-.4-.1-.9-.3-1.6-.6-2.8-1.2-4.6-4-4.7-4.2-.1-.2-1.1-1.5-1.1-2.8s.7-2 .9-2.3c.2-.2.6-.3.8-.3h.5c.2 0 .5 0 .7.5s.8 2 .9 2.1c.1.2.1.3 0 .5s-.1.3-.3.5l-.4.5c-.1.2-.3.3-.1.6s.8 1.2 1.6 2c1.1 1 2 1.3 2.3 1.4.3.1.5.1.7-.1l.9-1c.2-.2.4-.2.6-.1l2 .9c.2.1.4.2.4.3 0 .2 0 .9-.2 1.4z"/></svg>
+      </a>
+    </div>
+  </div>
+</footer>
+
+<!-- Floating WhatsApp -->
+<a class="fab" href="https://wa.me/77084711071" target="_blank" rel="noopener" aria-label="WhatsApp">
+  <svg viewBox="0 0 24 24" fill="currentColor"><path d="M19.11 17.27c-.28-.14-1.64-.81-1.89-.9-.25-.09-.44-.14-.62.14-.18.28-.71.9-.87 1.08-.16.18-.32.2-.6.07-.28-.14-1.17-.43-2.22-1.37-.82-.73-1.37-1.63-1.53-1.91-.16-.28-.02-.43.12-.57.13-.13.28-.32.42-.49.14-.16.18-.28.28-.46.09-.18.05-.35-.02-.49-.07-.14-.62-1.49-.85-2.04-.22-.53-.45-.46-.62-.47l-.53-.01c-.18 0-.48.07-.74.35-.25.28-.97.95-.97 2.31s.99 2.68 1.13 2.86c.14.18 1.95 2.98 4.72 4.18.66.28 1.18.45 1.58.58.66.21 1.27.18 1.75.11.53-.08 1.64-.67 1.87-1.32.23-.65.23-1.21.16-1.32-.07-.11-.25-.18-.53-.32zM12.04 2C6.5 2 2 6.5 2 12.04c0 1.79.47 3.53 1.36 5.06L2 22l5.07-1.33a9.96 9.96 0 0 0 4.97 1.33c5.54 0 10.04-4.5 10.04-10.04 0-2.68-1.04-5.2-2.94-7.1A9.97 9.97 0 0 0 12.04 2z"/></svg>
+</a>
+
+<script src="script.js"></script>
+</body>
+</html>
